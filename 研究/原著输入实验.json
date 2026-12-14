@@ -1,0 +1,181 @@
+{
+  "archive": "2026-12-12 原著输入实验公开核验数据",
+  "source": "历史《实绘核验.json》字段筛选；保留原图和输入散列，删除私有路径、文件ID、实际提示及人物原著附件内容。未重新运行实验。",
+  "requests": 9,
+  "images": 9,
+  "retries": 0,
+  "limitations": "逐次执行时间以原始回执为准。部分起始时间缺失或为估算；没有底层绘画模型版本、随机种子或隐式上下文元数据。显式提示以调用侧报告与已核同一SHA的文件绑定。",
+  "records": [
+    {
+      "condition": "S01_A",
+      "filename": "S01_A_小树.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "190361bb8c69689b7c4c8b4742a1a863dbf86e5a12690daa0fc12bda25ad2fcd",
+      "bytes": 3004414,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "4d4eb550523da4ce252e987b92f9c3b69fd8a9b63f2ebb9fd53537365a231a4d",
+      "explicit_full_source": false,
+      "reference_count": 3,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S01_B",
+      "filename": "S01_B_小树.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "1648cdd173bc630282398c07434fc27a118c7e887b5dd71fd9aa908eed9c01c7",
+      "bytes": 2990128,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "a8dce784d0cbddaf49a4af4b87e162134fb2dc2d1c50dbfc2be8d1fbf2402d27",
+      "explicit_full_source": true,
+      "reference_count": 3,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S01_C",
+      "filename": "S01_C_小树.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "b1b280efc9c7c1111568e34989ee7cdebc2b87af590f84d1a60afa328675b91c",
+      "bytes": 2892584,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "88fd524acc609d60b20e44dde8a8e9250f90b9f51b71ac0462b2bf4a1cd72f01",
+      "explicit_full_source": true,
+      "reference_count": 3,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S02_A",
+      "filename": "S02_A_蒸汽蜘蛛.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "0e644fca90d95c9b7343333b30002790e007016bb83bbd890612c92139f6f1e8",
+      "bytes": 3106636,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "70fa83ed6be832ca82358356aea4b968b7f9ad9f578dc0542f66eb06b9674c0c",
+      "explicit_full_source": false,
+      "reference_count": 2,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S02_B",
+      "filename": "S02_B_蒸汽蜘蛛.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "17893578d7bb75298d84317b49af79d0b88557a5e3f7c21e88415656c0e98c69",
+      "bytes": 3410563,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "606760709c6348840e03a3b9f1f88be6d2e6e8435947b66725823ca2bf066bfb",
+      "explicit_full_source": true,
+      "reference_count": 2,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S02_C",
+      "filename": "S02_C_蒸汽蜘蛛.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "1f85a632549e4175fbe3348fb5274171707a9f69d7040652ae909c597eea640f",
+      "bytes": 3381870,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "4db9d82b9e048b467e02e973eb5d63cd89346be9e154ce1eb12b1885baa716fa",
+      "explicit_full_source": true,
+      "reference_count": 2,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S01_A_R2",
+      "filename": "S01_A_R2_小树.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "6f7f71e3005833340033e5e8e7d260fc7e2eb978526b0d649a9cd4e984a96c92",
+      "bytes": 2961442,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "4d4eb550523da4ce252e987b92f9c3b69fd8a9b63f2ebb9fd53537365a231a4d",
+      "explicit_full_source": false,
+      "reference_count": 3,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S01_B_R2",
+      "filename": "S01_B_R2_小树.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "0ff331364495a640b46bd1652ed9ca143be59abd8ea05f6c9fcd2644a449d067",
+      "bytes": 2988421,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "a8dce784d0cbddaf49a4af4b87e162134fb2dc2d1c50dbfc2be8d1fbf2402d27",
+      "explicit_full_source": true,
+      "reference_count": 3,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    },
+    {
+      "condition": "S01_C_R2",
+      "filename": "S01_C_R2_小树.png",
+      "model_request": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "fork_turns": "none"
+      },
+      "sha256": "dc968c4d1ece904017f4afcec335382a80c2290827b8923bbcf4d9370b4ea2b2",
+      "bytes": 2948612,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "input_sha256": "88fd524acc609d60b20e44dde8a8e9250f90b9f51b71ac0462b2bf4a1cd72f01",
+      "explicit_full_source": true,
+      "reference_count": 3,
+      "historical_verification": "工具位置、Luna 保存副本、项目归档源文件三者逐字节一致"
+    }
+  ]
+}
